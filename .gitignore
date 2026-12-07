@@ -1,0 +1,49 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.venv/
+venv/
+
+# Parsed documents cache
+parsed_docs/
+.cache/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Build artifacts
+dist/
+build/
+
+# macOS
+.DS_Store
+rag_engine.egg-info/
+*.egg-info/
+node_modules/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Windows / editor
+desktop.ini
+Thumbs.db
+
+# Archives
+*.zip
+
+# Stray root-level npm files (the real ones live in frontend/ and backend/)
+/package.json
+/package-lock.json
+
+# Local deploy helper files that contain secrets — never commit
+deploy-secrets/
+
+eval/out/
