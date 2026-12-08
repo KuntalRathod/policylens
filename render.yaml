@@ -15,8 +15,8 @@ services:
   - type: web
     name: policylens-kuntal-api
     runtime: node
-    plan: starter
-    branch: feat/scalable-architecture
+    plan: free
+    branch: main
     rootDir: backend
     buildCommand: npm ci
     startCommand: npm start
@@ -28,7 +28,7 @@ services:
       - key: NODE_ENV
         value: production
       - key: SUPABASE_URL
-        value: https://vunrsplpurvevodesupu.supabase.co
+        value: https://eniwgmdjqfwzolmcsobe.supabase.co
       - key: SUPABASE_SERVICE_KEY
         sync: false
       - key: JWT_SECRET
@@ -44,14 +44,14 @@ services:
   - type: web
     name: policylens-kuntal-rag
     runtime: docker
-    plan: starter
-    branch: feat/scalable-architecture
+    plan: free
+    branch: main
     dockerfilePath: ./Dockerfile
     healthCheckPath: /
     autoDeploy: true
     envVars:
       - key: SUPABASE_URL
-        value: https://vunrsplpurvevodesupu.supabase.co
+        value: https://eniwgmdjqfwzolmcsobe.supabase.co
       - key: SUPABASE_SERVICE_KEY
         sync: false
       - key: INTERNAL_API_KEY
@@ -81,7 +81,7 @@ services:
   - type: web
     name: policylens-kuntal-web
     runtime: static
-    branch: feat/scalable-architecture
+    branch: main
     rootDir: frontend
     buildCommand: npm ci && npm run build
     staticPublishPath: out
@@ -92,7 +92,7 @@ services:
       - key: VITE_API_URL
         value: https://policylens-kuntal-api.onrender.com/api
       - key: VITE_SUPABASE_URL
-        value: https://vunrsplpurvevodesupu.supabase.co
+        value: https://eniwgmdjqfwzolmcsobe.supabase.co
       - key: VITE_SUPABASE_ANON_KEY
         sync: false                  # public "anon" key (Supabase → Settings → API)
     headers:

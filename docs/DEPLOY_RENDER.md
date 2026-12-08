@@ -4,8 +4,8 @@ Three parts, all created from `render.yaml` and deployed straight from a GitHub 
 
 | Service | What | Plan |
 |---|---|---|
-| `policylens-kuntal-api` | Node API (auth, uploads, chat proxy) | starter ($7/mo) |
-| `policylens-kuntal-rag` | Python RAG service + embedded ingest worker | starter ($7/mo) |
+| `policylens-kuntal-api` | Node API (auth, uploads, chat proxy) | free |
+| `policylens-kuntal-rag` | Python RAG service + embedded ingest worker | free |
 | `policylens-kuntal-web` | React frontend (static) | free |
 
 URLs: `https://policylens-kuntal-{api,rag,web}.onrender.com`. Supabase stays as the database/storage; Upstash Redis is optional.
@@ -18,7 +18,7 @@ URLs: `https://policylens-kuntal-{api,rag,web}.onrender.com`. Supabase stays as 
 
 ## 1. Create everything
 
-Render dashboard → **New → Blueprint** → choose this repo and the branch `feat/scalable-architecture`.
+Render dashboard → **New → Blueprint** → choose this repo and the branch `main`.
 Render reads `render.yaml` and lists the three services. Everything is preset except these secrets:
 
 | Variable | Service | Value |
@@ -58,7 +58,7 @@ Open `https://policylens-kuntal-web.onrender.com`, sign in, upload a PDF: it sho
 
 ## 6. After merging to `main`
 
-The services are pinned to `feat/scalable-architecture`. Once the branch is merged, change each service's **Branch** to `main`
+The services are pinned to `main`. Once the branch is merged, change each service's **Branch** to `main`
 in its Settings (or edit `branch:` in `render.yaml`).
 
 > **Plans:** `free` is fine for a demo, but free services sleep after 15 minutes idle, so the first request after a pause takes
