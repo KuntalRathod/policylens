@@ -88,7 +88,7 @@ services:
     autoDeploy: true
     envVars:
       - key: NODE_VERSION
-        value: "20"
+        value: "22"
       - key: VITE_API_URL
         value: https://policylens-kuntal-api.onrender.com/api
       - key: VITE_SUPABASE_URL
