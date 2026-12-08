@@ -1,7 +1,7 @@
 // k6 load test for the Node API.  https://k6.io/docs/get-started/installation/
 //
 //   k6 run loadtest/chat.js \
-//     -e BASE_URL=https://policylens-api.onrender.com/api \
+//     -e BASE_URL=https://policylens-kuntal-api.onrender.com/api \
 //     -e TOKEN=<a valid session JWT> \
 //     -e POLICY_ID=<a policy_id in 'ready' state that belongs to that user>
 //

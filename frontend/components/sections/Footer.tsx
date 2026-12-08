@@ -4,7 +4,7 @@ import Logo from '@/components/ui/Logo';
 const COLS = [
   { title: 'Product', links: [['Features', '/#features'], ['How it works', '/#how'], ['Use cases', '/#use-cases'], ['FAQ', '/#faq']] },
   { title: 'Workspace', links: [['Sign in', '/login/'], ['Create account', '/login/?mode=signup'], ['Open workspace', '/app/']] },
-  { title: 'Technical', links: [['Under the hood', '/#under-the-hood'], ['Source on GitHub', 'https://github.com/KuntalRathod']] },
+  { title: 'Technical', links: [['Under the hood', '/#under-the-hood'], ['Source on GitHub', 'https://github.com/KuntalRathod/policylens']] },
 ];
 
 export default function Footer() {

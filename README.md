@@ -7,6 +7,7 @@
 Upload an insurance or policy PDF, ask questions in plain English, and get answers
 backed by **the exact clause and page number**.
 
+[**Live demo**](https://policylens-kuntal-web.onrender.com/) ·
 [Architecture](docs/ARCHITECTURE.md) ·
 [RAG quality report](docs/RAG_EVAL.md) ·
 [Deploy guide](docs/DEPLOY_RENDER.md)
@@ -63,7 +64,7 @@ analysts reading regulatory circulars.
 ---
 
 ## Demo
-
+**Try it live:** <https://policylens-kuntal-web.onrender.com/>
 
 > The site runs on free hosting. If nobody has used it for about 15 minutes, the first request can take
 > **30–60 seconds** while the servers wake up. After that it is fast.
@@ -430,6 +431,13 @@ Load test (needs [k6](https://k6.io)): `k6 run loadtest/chat.js`.
 The whole stack is described in [`render.yaml`](render.yaml). In Render choose **New → Blueprint**, pick
 this repo, add the secret values, and it creates the three services. Step-by-step instructions are in
 **[docs/DEPLOY_RENDER.md](docs/DEPLOY_RENDER.md)**.
+
+| Service | URL |
+|---|---|
+| Web app | <https://policylens-kuntal-web.onrender.com> |
+| Node API | <https://policylens-kuntal-api.onrender.com/api/health> |
+| RAG service | <https://policylens-kuntal-rag.onrender.com/health/> |
+
 
 
 The web app is a static export (`next build` writes `frontend/out`), so it can also be hosted on any
