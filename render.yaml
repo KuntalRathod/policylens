@@ -28,7 +28,7 @@ services:
       - key: NODE_ENV
         value: production
       - key: SUPABASE_URL
-        value: https://eniwgmdjqfwzolmcsobe.supabase.co
+        value: https://chtxczzlhpxgeznoidgy.supabase.co
       - key: SUPABASE_SERVICE_KEY
         sync: false
       - key: JWT_SECRET
@@ -51,7 +51,7 @@ services:
     autoDeploy: true
     envVars:
       - key: SUPABASE_URL
-        value: https://eniwgmdjqfwzolmcsobe.supabase.co
+        value: https://chtxczzlhpxgeznoidgy.supabase.co
       - key: SUPABASE_SERVICE_KEY
         sync: false
       - key: INTERNAL_API_KEY
@@ -92,7 +92,7 @@ services:
       - key: VITE_API_URL
         value: https://policylens-kuntal-api.onrender.com/api
       - key: VITE_SUPABASE_URL
-        value: https://eniwgmdjqfwzolmcsobe.supabase.co
+        value: https://chtxczzlhpxgeznoidgy.supabase.co
       - key: VITE_SUPABASE_ANON_KEY
         sync: false                  # public "anon" key (Supabase → Settings → API)
     headers:
